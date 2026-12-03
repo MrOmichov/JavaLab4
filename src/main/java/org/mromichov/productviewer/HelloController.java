@@ -1,4 +1,4 @@
-package org.mromichov.java;
+package org.mromichov.productviewer;
 
 import javafx.fxml.FXML;
 import javafx.scene.control.Label;

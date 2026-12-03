@@ -1,6 +1,6 @@
-package org.mromichov.java.data.repository;
+package org.mromichov.productviewer.data.repository;
 
-import org.mromichov.java.domain.repository.ProductRepository;
+import org.mromichov.productviewer.domain.repository.ProductRepository;
 import org.mromichov.product.Product;
 
 import java.sql.Connection;

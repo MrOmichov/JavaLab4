@@ -1,6 +1,6 @@
-package org.mromichov.java.infrastructure;
+package org.mromichov.productviewer.infrastructure;
 
-import org.mromichov.java.infrastructure.exception.DatabaseInitializationException;
+import org.mromichov.productviewer.infrastructure.exception.DatabaseInitializationException;
 
 import java.sql.Connection;
 import java.sql.DriverManager;

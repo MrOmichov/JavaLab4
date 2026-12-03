@@ -1,4 +1,4 @@
-package org.mromichov.java;
+package org.mromichov.productviewer;
 
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;

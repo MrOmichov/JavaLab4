@@ -1,4 +1,4 @@
-package org.mromichov.java.domain.repository;
+package org.mromichov.productviewer.domain.repository;
 
 import org.mromichov.product.Product;
 

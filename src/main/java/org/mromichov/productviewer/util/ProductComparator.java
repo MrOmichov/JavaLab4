@@ -1,12 +1,12 @@
-package org.mromichov.java.util;
+package org.mromichov.productviewer.util;
 
 import org.mromichov.product.Product;
 
 import java.util.Comparator;
 
-public class ProductComparator<T extends Product> implements Comparator<T> {
+public class ProductComparator implements Comparator<Product> {
     @Override
-    public int compare(T product1, T product2) {
+    public int compare(Product product1, Product product2) {
         if (product1.getName().equals(product2.getName()))
             return product1.getDescription().compareTo(product2.getDescription());
         return product1.getName().compareTo(product2.getName());

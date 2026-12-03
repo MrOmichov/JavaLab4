@@ -1,10 +1,10 @@
-module org.mromichov.java {
+module org.mromichov.productviewer {
     requires javafx.controls;
     requires javafx.fxml;
     requires JavaLab3;
     requires java.sql;
 
 
-    opens org.mromichov.java to javafx.fxml;
-    exports org.mromichov.java;
+    opens org.mromichov.productviewer to javafx.fxml;
+    exports org.mromichov.productviewer;
 }
