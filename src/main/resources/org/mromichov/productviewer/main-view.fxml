@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.*?>
+<HBox fx:id="rootContainer" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity"
+      prefHeight="400.0" prefWidth="600.0" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.12"
+      xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.mromichov.productviewer.presentation.MainView">
+    <children>
+        <VBox fx:id="productListVBox" maxWidth="120.0">
+            <children>
+                <ScrollPane fx:id="productsScroll" prefHeight="200.0" prefWidth="200.0"/>
+                <Button fx:id="addNewProductButton" maxWidth="1.7976931348623157E308" mnemonicParsing="false"
+                        text="Добавить товар" onAction="#onAddButtonClick"/>
+            </children>
+        </VBox>
+        <VBox fx:id="productCardVBox" prefHeight="200.0" prefWidth="100.0" HBox.hgrow="ALWAYS">
+            <HBox.margin>
+                <Insets/>
+            </HBox.margin>
+        </VBox>
+    </children>
+    <padding>
+        <Insets bottom="15.0" left="15.0" right="15.0" top="15.0"/>
+    </padding>
+</HBox>

@@ -70,7 +70,8 @@
                         <!-- Default configuration for running with: mvn clean javafx:run -->
                         <id>default-cli</id>
                         <configuration>
-                            <mainClass>org.mromichov.java/org.mromichov.productviewer.HelloApplication</mainClass>
+                            <mainClass>org.mromichov.productviewer/org.mromichov.productviewer.ProductViewerApplication
+                            </mainClass>
                             <launcher>app</launcher>
                             <jlinkZipName>app</jlinkZipName>
                             <jlinkImageName>app</jlinkImageName>
