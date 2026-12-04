@@ -3,6 +3,7 @@ module org.mromichov.productviewer {
     requires javafx.fxml;
     requires JavaLab3;
     requires java.sql;
+    requires org.xerial.sqlitejdbc;
 
 
     opens org.mromichov.productviewer to javafx.fxml;
