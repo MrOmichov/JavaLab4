@@ -12,9 +12,9 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 public class ComparatorDemoTest {
     @Test
     public void sortsProductsCorrectlyWithGivenProductComparator() {
-        Product product3 = new PackagedPieceProduct("A", "a", 1, 3, new ProductPackage("My package", 1));
-        Product product2 = new PieceProduct("A", "z", 2);
-        Product product1 = new WeightedProduct("B", "a");
+        Product product3 = new PackagedPieceProduct("Apple", "awesome", 1, 3, new ProductPackage("My package", 1));
+        Product product2 = new PieceProduct("Apple", "good", 2);
+        Product product1 = new WeightedProduct("Beans", "awesome");
         Product[] products = {product1, product2, product3};
 
         ComparatorDemo.sortGoods(products, new ProductComparator());
